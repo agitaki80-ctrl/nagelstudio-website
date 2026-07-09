@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Anfrage | Studio Nagelina</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        Studio Nagelina
+    </div>
+
+    <nav>
+        <a href="index.html">Startseite</a>
+        <a href="anfrage.html">Anfrage</a>
+        <a href="index.html#kontakt">Kontakt</a>
+    </nav>
+</header>
+
+
+<section class="anfrage">
+
+<h1>💅 Individuelles Angebot</h1>
+
+<p>
+Da jedes Nageldesign einzigartig ist, erstellen wir gerne ein persönliches Angebot für dich.
+</p>
+
+
+<form id="ticketForm">
+
+
+<input type="text" placeholder="Dein Name" required>
+
+
+<input type="email" placeholder="Deine E-Mail" required>
+
+
+<input type="tel" placeholder="Telefonnummer">
+
+
+<select>
+
+<option>
+Welche Behandlung möchtest du?
+</option>
+
+<option>
+Neues Nageldesign
+</option>
+
+<option>
+Auffüllen
+</option>
+
+<option>
+Maniküre
+</option>
+
+<option>
+Andere Anfrage
+</option>
+
+</select>
+
+
+
+<textarea placeholder="Beschreibe deinen Wunsch (Design, Farbe, Terminwunsch...)"></textarea>
+
+
+
+<label>
+📷 Bilder hochladen (Inspiration oder Beispiel)
+</label>
+
+<input type="file" multiple accept="image/*">
+
+
+
+<button type="submit">
+Anfrage senden ✨
+</button>
+
+
+</form>
+
+
+<div id="success">
+</div>
+
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

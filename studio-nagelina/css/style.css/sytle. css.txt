@@ -1,0 +1,86 @@
+.anfrage{
+
+max-width:700px;
+margin:80px auto;
+padding:30px;
+text-align:center;
+
+}
+
+
+.anfrage form{
+
+display:flex;
+flex-direction:column;
+gap:18px;
+
+}
+
+
+
+.anfrage input,
+.anfrage textarea,
+.anfrage select{
+
+
+padding:15px;
+
+border-radius:15px;
+
+border:1px solid #d8a0a8;
+
+font-size:16px;
+
+}
+
+
+
+.anfrage textarea{
+
+height:150px;
+
+resize:none;
+
+}
+
+
+
+.anfrage button{
+
+background:
+linear-gradient(
+45deg,
+#d8a0a8,
+#d4af37
+);
+
+
+color:white;
+
+padding:15px;
+
+border:none;
+
+border-radius:30px;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+
+.success-box{
+
+margin-top:30px;
+
+padding:20px;
+
+background:#fff0f5;
+
+border-radius:20px;
+
+color:#8b4a55;
+
+}
